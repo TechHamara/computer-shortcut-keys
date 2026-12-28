@@ -6,6 +6,8 @@
 !play_store_mockups/
 
 # Explicitly ignored inside any tracked folder
+docs/GITHUB_PAGES_SETUP.md
+docs/PLAY_STORE_ASO_GUIDE.md
 *.apk
 *.aab
 *.idsig

@@ -11,8 +11,6 @@ Modern Android (Kotlin + Jetpack Compose + Material 3) productivity guide coveri
 ## Documentation & Legal Pages
 
 - [Live Site (GitHub Pages)](https://techhamara.github.io/computer-shortcut-keys/) — Hosted legal & policy hub.
-- [docs/PLAY_STORE_ASO_GUIDE.md](docs/PLAY_STORE_ASO_GUIDE.md) — Google Play Store ASO & top search ranking guide (Title, Short/Long Descriptions, Hindi localization, Screenshots, Vitals).
-- [docs/GITHUB_PAGES_SETUP.md](docs/GITHUB_PAGES_SETUP.md) — Step-by-step GitHub Pages, Play Console, and `app-ads.txt` setup guide (English + Hinglish).
 - [docs/index.html](docs/index.html) — Hosted Legal & Policy Hub landing page.
 - [docs/privacy-policy.html](docs/privacy-policy.html) — Google Play Console & AdMob compliant Privacy Policy.
 - [docs/terms-and-conditions.html](docs/terms-and-conditions.html) — Terms & Conditions.
