@@ -1,0 +1,34 @@
+# Public repo allowlist: keep source code, build files, APKs, and local config private
+/*
+!.gitignore
+!README.md
+!docs/
+!play_store_mockups/
+
+# Explicitly ignored inside any tracked folder
+*.apk
+*.aab
+*.idsig
+*.jks
+*.keystore
+*.p12
+*.pem
+key.properties
+local.properties
+.DS_Store
+*.log
+hs_err_pid*
+
+# Ignored private project files (covered by /* above, listed for clarity)
+# app/
+# gradle/
+# build.gradle.kts
+# settings.gradle.kts
+# gradle.properties
+# gradlew
+# gradlew.bat
+# APP_CONFIG.md
+# .gradle/
+# .kotlin/
+# .idea/
+# build/
